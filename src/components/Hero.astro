@@ -1,0 +1,134 @@
+---
+/* Sleek dark electrician/tech theme – unified neutral buttons that colorize on hover */
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Logo</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <style>
+      html, body {
+        height: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* Dark, subtle background gradient */
+      body {
+        background: radial-gradient(circle at 40% 20%, #1b1b1d 0%, #0d0d0f 60%, #000 100%);
+        color: #eaeaea;
+        font-family: "Inter", system-ui, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+      }
+
+      .navigation {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 1.5rem 0 0.5rem 0; /* reduce bottom padding */
+}
+
+     .logo {
+  width: 250px;        /* bigger size */
+  height: auto;
+  filter: drop-shadow(0 0 14px rgba(255,255,255,0.15));
+   
+}
+
+
+
+
+     .socials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem 0 4rem; /* reduced top padding */
+  width: 100%;
+}
+
+      /* Base neutral button style */
+      .btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 50%;
+        max-width: 400px;
+        padding: 1rem;
+        border-radius: 14px;
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        background: linear-gradient(145deg, #1c1c1e, #111113);
+        border: 1px solid rgba(255,255,255,0.1);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.5), inset 0 1px 1px rgba(255,255,255,0.05);
+        transition: all 0.35s ease;
+      }
+
+      .btn i {
+        font-size: 22px;
+        opacity: 0.9;
+      }
+
+      /* Shared hover transition base */
+      .btn:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 0 25px rgba(255,255,255,0.1);
+      }
+
+      /* Individual color reveals */
+     .btn.email:hover {
+  background: linear-gradient(145deg, #00c853, #009624);
+  box-shadow: 0 0 25px rgba(0,200,83,0.45);
+}
+      .btn.instagram:hover {
+        background: linear-gradient(145deg, #f09433, #bc1888);
+        box-shadow: 0 0 25px rgba(188,24,136,0.45);
+      }
+      .btn.twitter:hover {
+        background: linear-gradient(145deg, #1DA1F2, #0d8ddb);
+        box-shadow: 0 0 25px rgba(29,161,242,0.45);
+      }
+      .btn.facebook:hover {
+        background: linear-gradient(145deg, #1877F2, #0d58b3);
+        box-shadow: 0 0 25px rgba(24,119,242,0.45);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="navigation">
+      <img src="/logo.svg" alt="Richard Allen Newbill logo" class="logo" />
+    </div>
+
+    <div class="socials">
+      <a href="mailto:President@richardnewbill.com" class="btn email">
+        <i class="fa-solid fa-inbox"></i> Email
+      </a>
+
+      <a href="https://instagram.com/richnewbill" target="_blank" class="btn instagram">
+        <i class="fa-brands fa-instagram"></i> Instagram
+      </a>
+
+      <a href="https://x.com/richnewbill" target="_blank" class="btn twitter">
+        <i class="fa-brands fa-x-twitter"></i> Twitter
+      </a>
+
+      <a href="https://facebook.com/richardnewbill" target="_blank" class="btn facebook">
+        <i class="fa-brands fa-facebook-f"></i> Facebook
+      </a>
+    </div>
+  </body>
+</html>
